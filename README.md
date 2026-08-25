@@ -1,3 +1,5 @@
+
+
 android-flatUiColors
 ====================
 
@@ -26,6 +28,6 @@ Now, you can use the colors in your xml layouts:
 
 or in java like this:
 ```java
-Color midnightBlue = getApplicationContext().getResources().getColor(R.id.flatui_midnight_blue)
+Color midnightBlue = getApplicationContext().getResources().getColor(R.color.flatui_midnight_blue)
 MyTextView.setTextColor(midnightBlue);
 ```
